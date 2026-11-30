@@ -1,7 +1,7 @@
 From 3630658e707c13691ddbaf606bab813d2e2e95e1 Mon Sep 17 00:00:00 2001
 From: Darlene Wu <darlenewu1310@gmail.com>
 Date: Sun, 29 Nov 2026 20:50:13 -0800
-Subject: [PATCH] Rebrand Chromium to Port
+Subject: [PATCH 1/2] Rebrand Chromium to Port
 
 ---
  chrome/app/chromium_strings.grd            | 1394 ++++++++++----------
